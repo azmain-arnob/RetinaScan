@@ -1,0 +1,19 @@
+# Core
+numpy
+pandas
+scikit-learn
+matplotlib
+Pillow
+opencv-python
+tqdm
+
+# CSE445 — VisionGuard (classical ML + custom CNN)
+tensorflow
+xgboost
+scikit-image        # HOG features
+umap-learn          # UMAP visualization
+
+# CSE465 — SimCNN vs ResNet-50 (deep learning)
+torch
+torchvision
+psutil              # resource / memory profiling
