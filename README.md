@@ -1,4 +1,4 @@
-# RetinaScan — Multi-Label Retinal Disease Detection from Fundus Scans
+# VisionGuard — Multi-Label Retinal Disease Detection from Fundus Scans
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
@@ -8,7 +8,7 @@
 ![Colab](https://img.shields.io/badge/Runs%20on-Google%20Colab-F9AB00?logo=googlecolab&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-RetinaScan is a two-part study on **automatically detecting multiple retinal diseases from a single fundus photograph** — a multi-label classification problem on the **RFMiD** dataset (45 disease labels + an overall disease-risk flag). Diabetic Retinopathy, Glaucoma, and Age-related Macular Degeneration are leading causes of preventable blindness; automated screening can extend early diagnosis to regions with few ophthalmologists.
+VisionGuard is a two-part study on **automatically detecting multiple retinal diseases from a single fundus photograph** — a multi-label classification problem on the **RFMiD** dataset (45 disease labels + an overall disease-risk flag). Diabetic Retinopathy, Glaucoma, and Age-related Macular Degeneration are leading causes of preventable blindness; automated screening can extend early diagnosis to regions with few ophthalmologists.
 
 The repository brings together two university projects that attack the same problem from two angles:
 
@@ -36,7 +36,7 @@ Both projects use the **same RFMiD dataset and the same multi-label framing**, s
 ## Repository Structure
 
 ```text
-RetinaScan/
+VisionGuard/
 ├── README.md
 ├── requirements.txt
 ├── LICENSE
